@@ -35,7 +35,7 @@ download_file() {
   elif command -v wget >/dev/null 2>&1; then
     wget -q "$url" -O "$out"
   else
-    echo "Error: Neither curl nor wget is installed."
+    echo "Error Neither curl nor wget is installed."
     exit 1
   fi
 }
